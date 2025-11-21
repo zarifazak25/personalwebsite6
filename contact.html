@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Your Name</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-content">
+            <a href="index.html" class="nav-logo">Your Name</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-bg"></div>
+        <div class="container">
+            <h1 class="page-title">Let's Connect</h1>
+            <p class="page-lead">
+                Ready to turn your learning data into actionable insights? Let's start a conversation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-layout">
+                
+                <!-- Contact Information -->
+                <div class="contact-info-side">
+                    <h2>Get In Touch</h2>
+                    <p class="contact-intro">
+                        Whether you have a specific project in mind or want to explore how
+                        learning analytics can benefit your organization, I'd love to hear from you.
+                    </p>
+
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:your.email@example.com">your.email@example.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                    <rect x="2" y="9" width="4" height="12"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/in/yourprofile" target="_blank">Connect on LinkedIn</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/yourusername" target="_blank">View My Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="availability">
+                        <h4>Availability</h4>
+                        <p>Currently available for consulting projects and collaborations.</p>
+                        <p class="response-time">I typically respond within 24 hours.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-side">
+                    <form class="contact-form">
+                        <p class="form-note">
+                            <strong>Note:</strong> To make this form functional, connect it to 
+                            Formspree or similar service.
+                        </p>
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="organization">Organization</label>
+                            <input type="text" id="organization" name="organization">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest">I'm interested in...</label>
+                            <select id="interest" name="interest">
+                                <option value="">Select an option</option>
+                                <option value="consulting">Consulting Project</option>
+                                <option value="analysis">Data Analysis</option>
+                                <option value="evaluation">Program Evaluation</option>
+                                <option value="dashboard">Dashboard Development</option>
+                                <option value="training">Training/Workshop</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Tell me about your project</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Offered -->
+    <section class="services-offered">
+        <div class="container">
+            <div class="section-intro-center">
+                <h2 class="section-title">How I Can Help</h2>
+            </div>
+
+            <div class="services-list">
+                <div class="service-item">
+                    <h3>Learning Analytics Consulting</h3>
+                    <p>
+                        Strategic guidance on building analytics capabilities, selecting tools,
+                        and implementing data-driven decision making in your organization.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Custom Analysis Projects</h3>
+                    <p>
+                        Deep-dive analyses of your learning data to answer specific questions
+                        and uncover insights that drive improvement.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Dashboard & Reporting</h3>
+                    <p>
+                        Design and development of interactive dashboards and automated reports
+                        that make data accessible to all stakeholders.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Program Evaluation</h3>
+                    <p>
+                        Rigorous evaluation of learning programs to measure effectiveness,
+                        ROI, and areas for improvement.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Training & Workshops</h3>
+                    <p>
+                        Professional development for teams on data literacy, analytics tools,
+                        and evidence-based decision making.
+                    </p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Research Partnerships</h3>
+                    <p>
+                        Collaborate on research projects exploring learning analytics,
+                        educational data mining, and evidence of impact.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h3>Your Name</h3>
+                    <p>Learning Analyst · Data Storyteller</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="work.html">Work</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Your Name. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
